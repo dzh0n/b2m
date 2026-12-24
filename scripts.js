@@ -88,6 +88,7 @@ $(function () {
   });
 
   const $reviews = $('#reviews');
+  $reviews.find('.review-card:nth-child(3n)').addClass('review-card--gradient');
   const reviewsCarousel = new Swiper('#reviews-carousel', {
     loop: true,
     slidesPerView: 'auto',

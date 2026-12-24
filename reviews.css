@@ -52,15 +52,15 @@
   color: var(--color-text);
 }
 
-.review-card:has(:focus-visible) {
+.review-card--gradient {
   --review-background: var(--review-highlight);
   --review-more-color: var(--color-text);
 }
 
 @media (hover: hover) {
-  .review-card:hover {
-    --review-background: var(--review-highlight);
-    --review-more-color: var(--color-text);
+  .review-card__more:hover {
+    color: var(--color-text);
+    text-decoration-thickness: 2px;
   }
 }
 
@@ -206,7 +206,7 @@
 @media (max-width: 599px) {
   .reviews {
     --review-gap: 50px;
-    --review-glow: url("./assets/reviews/glow-mobile.svg");
+    --review-glow: url("./assets/reviews/glow-mobile.svg?v=2");
     --review-glow-top: -518px;
   }
 

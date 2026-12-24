@@ -462,8 +462,8 @@
 .creative-case--samokat {
   --case-pattern: url("./assets/services/samokat-pattern-top.svg"), url("./assets/services/samokat-pattern-left.svg"), url("./assets/services/samokat-pattern-right.svg");
 
-  background-position: center top 7px, left top, right top 56px;
-  background-size: min(69%, 254px) auto, auto 70%, auto 55%;
+  background-position: center top 7px, left top 8px, right bottom;
+  background-size: min(69%, 248px) auto, min(14%, 53px) auto, min(13%, 50px) auto;
 }
 
 .creative-case--preginor {
@@ -568,7 +568,6 @@
   flex: none;
 }
 
-.awards-tip__mobile,
 .lecture-meetings__description {
   display: none;
 }
@@ -625,6 +624,14 @@
   margin-block-start: 10px;
   color: #b52050;
   font-size: 10px;
+  font-weight: var(--weight-semibold);
+  line-height: 1.2;
+}
+
+.lecture-speaker .service-list {
+  font-weight: var(--weight-regular);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
 }
 
 .lecture-meetings {
@@ -817,8 +824,8 @@
 
   .service-tabs {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    max-inline-size: 317px;
-    margin-inline: auto;
+    max-inline-size: none;
+    margin-inline: 15px;
     margin-block-end: 15px;
   }
 
@@ -1121,14 +1128,6 @@
     line-height: 10px;
   }
 
-  .awards-tip__desktop {
-    display: none;
-  }
-
-  .awards-tip__mobile {
-    display: inline;
-  }
-
   .service-lecture {
     grid-template-areas: "intro" "speaker" "meetings" "telegram";
   }
@@ -1213,20 +1212,19 @@
   }
 
   .lecture-meetings .service-pills li {
+    display: flex;
+    align-items: center;
+    gap: 5px;
     padding-inline: 10px;
   }
 
   .lecture-meetings .service-pills li::before {
-    display: inline-grid;
-    place-items: center;
+    flex: none;
     inline-size: 10px;
     block-size: 10px;
-    margin-inline-end: 5px;
     border-radius: 50%;
-    background: var(--service-gradient);
-    font-size: 7px;
-    vertical-align: 1px;
-    content: "✓";
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2.5 5.2 4.3 7 7.6 3' fill='none' stroke='white' stroke-width='1.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat, var(--service-gradient);
+    content: "";
   }
 
   .lecture-telegram {
